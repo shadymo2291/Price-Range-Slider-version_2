@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+:root {
+    --main-color:#9c27b0;
+    --second-color:#e91e63;
+    --font-color:#fff;
+    --border-radius: 5px;
+    --main-padding: 20px;
+    --main-margin: 15px;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(45deg, var(--main-color), var(--second-color));
+}
+
+main {
+    width: 350px;
+    background-color: var(--font-color);
+    padding: var(--main-padding);
+    border-radius: var(--border-radius);
+    box-shadow: 0px 0px 20px -5px black;
+    position: relative;
+}
+
+header {
+    text-align: center;
+    margin-bottom: var(--main-margin);
+}
+
+header h1 {
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    background-image: linear-gradient(90deg, var(--main-color), var(--second-color));
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+header p {
+    font-size: 15px;
+    letter-spacing: -0.5px;
+    color: var(--main-color);
+    font-weight: 600;
+}
+
+.priceInfo {
+    margin-bottom: var(--main-margin);
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--main-color);
+}
+
+.max p {
+    text-align: end;
+}
+
+.price {
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+
+}
+
+.price input {
+    width: 70px;
+    border: 2px solid var(--main-color);
+    border-radius: var(--border-radius);
+    padding: var(--border-radius);
+    color: var(--second-color);
+    font-weight: bold;
+    text-align: center;
+}
+
+.price input::-webkit-inner-spin-button,
+.price input::-webkit-outer-spin-button {
+    appearance: none;
+}
+
+.price input:focus {
+    outline: none;
+}
+
+.sliderContainer {
+    border: 2px solid;
+    height: 8px;
+    border-radius: var(--border-radius);
+    position: relative;
+}
+
+.slider {
+    background-image: linear-gradient(90deg, var(--main-color), var(--second-color));
+    height: 100%;
+    border-radius: var(--border-radius);
+    position: absolute;
+    right: 0;
+    left: 0;
+}
+
+.ranges {
+    position: relative;
+}
+.ranges input {
+    width: calc(100% + 10px);
+    appearance: none;
+    background: none;
+    pointer-events: none;
+    position: absolute;
+    left: -5px;
+    top: -11px;
+}
+
+.ranges input::-webkit-slider-thumb {
+    appearance: none;
+    pointer-events: auto;
+    cursor: pointer;
+    width: 15px;
+    height: 15px;
+    border: 1px solid;
+    border-radius: 50%;
+    background-color: #fff;
+}
+
+.note {
+    width: 100%;
+    background-color: var(--font-color);
+    padding: 10px;
+    border-radius: var(--border-radius);
+    box-shadow: 0px 0px 20px -5px black;
+    position: absolute;
+    left: 0;
+    bottom: -130px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    color: #9c27b0;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.note > p {
+    font-size: 13px;
+    padding-left: 5px;
+}
+
+.note > p:first-child {
+    align-self: center;
+    background-image: linear-gradient(90deg, var(--main-color), var(--second-color));
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.note span {
+    color: var(--second-color);
+    font-weight: bold;
+}
